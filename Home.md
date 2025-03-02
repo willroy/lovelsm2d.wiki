@@ -9,3 +9,14 @@ It supports;
 - debug mode with changeable keybind/s in keybind config
 - overriding default config to change many variables (e.g. window size and styling, font, cursor, paths, debug window stlying)
 - overriding default and adding new keybinds in json
+
+
+Reserved Global Variables:
+- engine
+- data
+- helper
+- input
+- globals
+- events
+- debugInfo
+- nodeManager
