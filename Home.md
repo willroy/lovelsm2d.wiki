@@ -1,6 +1,6 @@
 ## Welcome to the Lovelsm2d Documentation!
 
-This project is designed to allow for node based game making with event scripting. It is built on top of Love2d.
+Lovelsm2d is a project designed to allow for node based game making with event scripting. It is built on top of Love2d.
 
 It supports;
 - definining nodes (with handle, x, y, w, h, image, zIndex, interactable) in json
